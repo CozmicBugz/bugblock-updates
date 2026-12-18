@@ -1,0 +1,1 @@
+{"addons": {"ad-blocker-tracking@bugcore.local": {"updates": [{"version": "0.4.2", "update_link": "https://cozmicbugz.github.io/bugblock-updates/bugblock-0.4.2.xpi", "update_hash": "sha256:f648447e6a405dc42fe02387ef7a23ed26d8d9e6885a64432c0c5bb677d69961", "applications": {"gecko": {"strict_min_version": "140.0"}}}]}}}
